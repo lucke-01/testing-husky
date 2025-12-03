@@ -1,0 +1,3 @@
+echo "husky is here"
+node --version
+echo "end husky is here"
